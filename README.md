@@ -51,4 +51,4 @@ Completed
 ## Project Screenshots
 
 ### AddressBook Main Menu
-![Main Menu](Screenshots/Screenshots)
+![Main Menu](https://github.com/mandadi-jyothi/AddressBook/tree/main/Screenshots))
