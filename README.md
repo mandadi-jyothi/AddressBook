@@ -51,4 +51,4 @@ Completed
 ## Project Screenshots
 
 ### AddressBook Main Menu
-![Main Menu](Screenshots/Screenshots.png)
+![Main Menu](Screenshots/Screenshots)
